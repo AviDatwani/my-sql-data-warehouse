@@ -1,0 +1,4 @@
+customer_id,name,email,join_date
+201,Alice Lee,alice@email.com,2023-12-01
+202,Bob Chen,bob@email.com,2023-12-15
+203,Carol Davis,carol@email.com,2024-01-10
