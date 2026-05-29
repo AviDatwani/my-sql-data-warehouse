@@ -80,16 +80,12 @@ my_sql_warehouse/
 - **Python 3.10+** with `pip`
 - **Git** (optional, for cloning)
 
-### 1. Clone or Create the Project
-
-If you haven't already, create the project folder and files as described in the setup guide.  
-Or clone from your GitHub repository:
 
 ```bash
 git clone https://github.com/yourusername/my_sql_warehouse.git
 cd my_sql_warehouse
 
-### 2.Start PostgreSQL with Docker Compose
+### Start PostgreSQL with Docker Compose
 ### bash
 docker-compose up -d
 This command:
@@ -108,7 +104,7 @@ Verify the container is running:
 
 ### bash
 docker ps
-### 3. Install Python Dependencies
+###  Install Python Dependencies
 ### bash
 pip install pandas psycopg2-binary sqlalchemy
 ### 4. Run the ETL Pipeline
@@ -124,7 +120,7 @@ text
 ✅ Quality check passed: no missing customer_ids
 
 🎉 ETL pipeline finished successfully!
-### 5. Query the Results
+###  Query the Results
 ### bash
 python query.py
 Or connect directly using any PostgreSQL client (psql, DBeaver, pgAdmin) with:
