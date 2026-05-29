@@ -82,7 +82,7 @@ my_sql_warehouse/
 
 
 ```bash
-git clone https://github.com/yourusername/my_sql_warehouse.git
+git clone https://github.com/AviDatwani/my_sql_warehouse.git
 cd my_sql_warehouse
 
 ### Start PostgreSQL with Docker Compose
